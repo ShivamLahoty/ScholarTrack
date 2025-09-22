@@ -1,16 +1,26 @@
-<<<<<<< HEAD
-# React + Vite
+ScholarTrack Internship – Shivam Lahoty
+Welcome to the repository for my internship at ScholarTrack, undertaken under the guidance of Professor Dr. Mohandas Shenoy P at MIT Manipal. This README highlights contributions, technologies used, and key learnings from my experience as a Summer Intern (June–July 2025).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+During the internship, the focus was on optimizing the frontend performance of the ScholarTrack academic management portal. Major responsibilities included streamlining navigation flows, ensuring clear and intuitive data visualization, and enhancing user experience for both faculty and research scholars. The platform supports:
+1.Adding, updating, and deleting scholar records
+2.Managing DAC meeting dates and confirmation letters
+3.Viewing guide and scholar details for coordinators and research scholars
+4.Generating departmental reports in XLS/PDF formats
 
-Currently, two official plugins are available:
+Key Contributions
+1.Optimized page navigation and reduced latency in scholar/faculty dashboard modules
+2.Revamped data visualization components for clarity and ease of use
+3.Implemented CRUD operations for research scholar records with robust validation
+4.Automated report generation in multiple formats for the Research Consultancy department
+5.Participated in requirement gathering, system analysis, and project documentation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Skills and Technologies Used
+1.Frontend: React.js, CSS, HTML, JavaScript
+2.Backend: Node.js (basics), SQL (MySQL, PostgreSQL)
+3.Tools: VSCode, Firebase, Git, Microsoft Office Suite
+4.Practices: Responsive UI design, system documentation, academic domain workflow integration
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# ScholarTrack
->>>>>>> 907018e288a733049dd037024a8e520fa362dabd
+Learning Outcomes
+1.Hands-on exposure to academic software project cycles, from requirements to deployment
+2.Improved understanding of system analysis, user requirements, and module documentation
+3.Fostered teamwork, communication, and agile problem-solving in an academic setting
