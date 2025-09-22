@@ -1,0 +1,18 @@
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+    def display(self):
+        print("Name:", self.name)
+        print("Marks:", self.marks)
+
+# Taking input
+name = input("Enter student's name: ")
+marks = int(input("Enter marks: "))
+
+# Creating object
+s1 = Student(name, marks)
+
+# Displaying student details
+s1.display()
